@@ -300,19 +300,19 @@ footer p{max-width:620px}
     </div>
     <div class="docs">
       <article class="doc rv">
-        <div class="th"><img src="assets/thumbs/BEAC-WISE-Facilitator-Guide---Unit-1.webp" alt="Facilitator Guide cover" loading="lazy"></div>
+        <div class="th"><img src="assets/thumbs/BEAC-WISE-Facilitator-Guide---Unit-1.webp" alt="Facilitator Guide cover"></div>
         <div class="bd"><span class="tag">25 pages</span><h3>Facilitator Guide</h3>
           <p>Unit overview, lesson breakdowns, objectives, timed instruction, materials and checks for understanding.</p>
           <div class="row"><button class="btn navy sm" data-open="files/unit-1/BEAC-WISE-Facilitator-Guide---Unit-1.pdf" data-title="Unit 1 Facilitator Guide">Open</button><a class="btn line sm" href="files/unit-1/BEAC-WISE-Facilitator-Guide---Unit-1.pdf" download>Download</a></div></div>
       </article>
       <article class="doc rv">
-        <div class="th"><img src="assets/thumbs/BEAC-WISE-Student-Workbook---Unit-1.webp" alt="Student Workbook cover" loading="lazy"></div>
+        <div class="th"><img src="assets/thumbs/BEAC-WISE-Student-Workbook---Unit-1.webp" alt="Student Workbook cover"></div>
         <div class="bd"><span class="tag">11 pages &middot; fillable</span><h3>Student Workbook</h3>
           <p>The student-facing pages for the whole unit, ready to fill in on screen or print.</p>
           <div class="row"><button class="btn navy sm" data-open="files/unit-1/BEAC-WISE-Student-Workbook---Unit-1.pdf" data-title="Unit 1 Student Workbook">Open</button><a class="btn line sm" href="files/unit-1/BEAC-WISE-Student-Workbook---Unit-1.pdf" download>Download (30 MB)</a></div></div>
       </article>
       <article class="doc rv">
-        <div class="th"><img src="assets/thumbs/BEAC-WISE-Unit-1-Teacher-Answer-Key.webp" alt="Teacher Answer Key cover" loading="lazy"></div>
+        <div class="th"><img src="assets/thumbs/BEAC-WISE-Unit-1-Teacher-Answer-Key.webp" alt="Teacher Answer Key cover"></div>
         <div class="bd"><span class="tag staff">Staff only</span><h3>Teacher Answer Key</h3>
           <p>Answers and scoring guidance for the workbook. Keep with staff, not student access.</p>
           <div class="row"><button class="btn navy sm" data-open="files/unit-1/BEAC-WISE-Unit-1-Teacher-Answer-Key.pdf" data-title="Unit 1 Teacher Answer Key">Open</button><a class="btn line sm" href="files/unit-1/BEAC-WISE-Unit-1-Teacher-Answer-Key.pdf" download>Download</a></div></div>
@@ -402,7 +402,7 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
 function card(L,x){
   const th=x.th?T+x.th+'.webp':thumb(x.f);
-  return `<button class="card" data-open="${dirOf(L)+x.f}" data-title="${esc(x.t)}"><div class="im"><img src="${th}" alt="" loading="lazy"></div><div class="tt"><b>${esc(x.t)}</b><span>${esc(x.s)}</span></div></button>`;
+  return `<button class="card" data-open="${dirOf(L)+x.f}" data-title="${esc(x.t)}"><div class="im"><img src="${th}" alt=""></div><div class="tt"><b>${esc(x.t)}</b><span>${esc(x.s)}</span></div></button>`;
 }
 function lessonHTML(L,i){
   const n=TITLES[L.id].length, d=dirOf(L);
@@ -413,7 +413,7 @@ function lessonHTML(L,i){
   <article class="lesson rv">
     <div class="l-head"><i class="bar a"></i><i class="bar b"></i>
       <div class="tx"><div class="num">${L.num}</div><h3>${L.title}</h3><div class="sub">${L.sub}</div><p>${L.blurb}</p></div>
-      <div class="art"><img src="assets/art/hero-${L.id}.webp" alt="" loading="lazy"></div></div>
+      <div class="art"><img src="assets/art/hero-${L.id}.webp" alt=""></div></div>
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-tab="slides">Slides<span class="n">${n}</span></button>
       <button role="tab" aria-selected="false" data-tab="tool">Interactive tool</button>
@@ -427,7 +427,7 @@ function lessonHTML(L,i){
         <div class="stage"><img alt=""><button class="arr prev" aria-label="Previous slide">&#8249;</button><button class="arr next" aria-label="Next slide">&#8250;</button></div>
         <div class="vbar"><span class="cnt"></span><span class="cap"></span><span class="hint">&larr; &rarr; keys to navigate</span>
           <button class="ic fs" aria-label="Full screen" title="Full screen">&#9974;</button></div>
-        <div class="strip">${Array.from({length:n},(_,k)=>`<button data-i="${k}" aria-label="Slide ${k+1}"><img src="${S}${L.id}-${String(k+1).padStart(2,'0')}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
+        <div class="strip">${Array.from({length:n},(_,k)=>`<button data-i="${k}" aria-label="Slide ${k+1}"><img src="${S}t-${L.id}-${String(k+1).padStart(2,'0')}.jpg" alt=""></button>`).join('')}</div>
       </div>
       <div class="row" style="margin-top:18px"><a class="btn navy sm" href="${d+L.pptx}" download>Download PowerPoint (.pptx)</a></div>
     </div>
@@ -447,7 +447,7 @@ function lessonHTML(L,i){
     <div class="panel" data-panel="family">
       <div class="langs" role="group" aria-label="Language"><button class="on" data-lang="en">English</button><button data-lang="es">Espa&ntilde;ol</button></div>
       <div class="fam">
-        <button class="card" data-fam data-open="${d+L.fam.en}" data-title="Family Connections ${L.id.slice(1,2)}.${L.id.slice(2)}"><div class="im"><img src="${thumb(L.fam.en)}" alt="" loading="lazy"></div></button>
+        <button class="card" data-fam data-open="${d+L.fam.en}" data-title="Family Connections ${L.id.slice(1,2)}.${L.id.slice(2)}"><div class="im"><img src="${thumb(L.fam.en)}" alt=""></div></button>
         <div><h4><span>Take it home</span>Family Connections</h4>
           <p>A one-page take-home with what families should know, a conversation starter and a short activity to try together. Starter question: <i>&ldquo;${esc(L.fam.talk)}&rdquo;</i></p>
           <div class="row"><button class="btn navy sm" data-famopen>Open</button><a class="btn line sm" data-famdl download href="${d+L.fam.en}">Download</a></div></div>
@@ -508,6 +508,7 @@ document.getElementById('mclose').onclick=closeDoc;
 modal.addEventListener('click',e=>{if(e.target===modal)closeDoc()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('on'))closeDoc()});
 
+addEventListener('load',()=>setTimeout(()=>{LESSONS.forEach(L=>TITLES[L.id].forEach((_,k)=>{new Image().src=`${S}${L.id}-${String(k+1).padStart(2,'0')}.jpg`}))},600));
 /* hero art rotator + counters + reveal + nav highlight */
 const arts=[...document.querySelectorAll('.hero-art img')];let ai=0;
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{arts[ai].classList.remove('show');ai=(ai+1)%arts.length;arts[ai].classList.add('show')},3800);
