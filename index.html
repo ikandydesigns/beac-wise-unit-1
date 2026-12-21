@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEAC WISE Financial Literacy | Unit 1: Budgeting &amp; Planning</title>
+<meta name="description" content="Unit 1 of the BEAC WISE Financial Literacy curriculum, Grades 7-12: facilitator guide, student workbook, answer key, slides, worksheets, interactive tools and bilingual family connections.">
+<meta name="theme-color" content="#071d44">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-16.png" sizes="16x16" type="image/png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BEAC WISE Financial Literacy | Unit 1: Budgeting & Planning">
+<meta property="og:description" content="Facilitator guide, workbook, answer key, slides, worksheets and interactive tools for Unit 1, Grades 7-12.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Caveat:wght@700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#071d44; --navy2:#0b2a5e; --navy3:#102f6b;
+  --cyan:#00d6df; --lime:#78ff22; --red:#ff3d5a;
+  --ink:#0d1b36; --muted:#52627d; --line:#dfe6f1; --paper:#f4f7fc; --white:#fff;
+  --head:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+  --script:'Caveat','Segoe Script',cursive;
+  --body:'Montserrat','Segoe UI',system-ui,sans-serif;
+  --serif:'Liberation Serif','Times New Roman',Georgia,serif;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* slashes */
+.slashes{display:inline-flex;gap:5px;vertical-align:middle}
+.slashes i{display:block;width:14px;height:22px;transform:skewX(-24deg)}
+.slashes i:nth-child(1){background:var(--cyan)}.slashes i:nth-child(2){background:var(--lime)}.slashes i:nth-child(3){background:var(--red)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(7,29,68,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:62px}
+.nav img.logo{height:30px;width:auto}
+.nav nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.nav nav a{color:#cfe0ff;text-decoration:none;font-weight:600;font-size:.82rem;padding:8px 13px;border-radius:99px;letter-spacing:.02em;transition:.2s}
+.nav nav a:hover,.nav nav a.on{background:var(--lime);color:var(--navy)}
+@media(max-width:760px){.nav nav a:not(.keep){display:none}}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(900px 500px at 78% 40%,rgba(0,214,223,.22),transparent 60%),radial-gradient(700px 400px at 10% 110%,rgba(120,255,34,.14),transparent 60%)}
+.hero .bar{position:absolute;z-index:-1;transform:skewX(-24deg);opacity:.9}
+.hero .b1{width:90px;height:140%;left:46%;top:-20%;background:var(--cyan);opacity:.16}
+.hero .b2{width:46px;height:140%;left:54%;top:-20%;background:var(--lime);opacity:.20}
+.hero .b3{width:22px;height:140%;left:59%;top:-20%;background:var(--red);opacity:.22}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;min-height:620px;padding:60px 0 50px}
+.eyebrow{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:var(--cyan);display:flex;align-items:center;gap:14px}
+.hero h1{font-family:var(--head);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(3.2rem,8.2vw,7rem);line-height:.9;margin:18px 0 8px;letter-spacing:.005em}
+.hero h1 span{color:var(--lime);display:block}
+.hero .script{font-family:var(--script);font-size:clamp(1.7rem,3.4vw,2.5rem);color:var(--cyan);margin-bottom:18px;transform:rotate(-2deg);display:inline-block}
+.hero p.lead{max-width:540px;color:#cfe0ff;font-size:1.05rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:99px;font-weight:700;font-size:.9rem;text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s;letter-spacing:.01em}
+.btn:hover{transform:translateY(-2px)}
+.btn.lime{background:var(--lime);color:var(--navy);box-shadow:0 8px 24px rgba(120,255,34,.28)}
+.btn.ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.line{border:2px solid var(--navy);color:var(--navy)}
+.btn.line:hover{background:var(--navy);color:#fff}
+.btn.sm{padding:9px 16px;font-size:.8rem}
+.hero-art{position:relative;aspect-ratio:1;max-width:560px;margin-left:auto;width:100%}
+.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:28px;
+  -webkit-mask-image:radial-gradient(closest-side,#000 82%,transparent 100%);mask-image:radial-gradient(closest-side,#000 82%,transparent 100%);
+  transition:opacity .9s}
+.hero-art img:not(.show){opacity:0}
+.chips{position:absolute;display:flex;gap:10px;flex-wrap:wrap;left:0;bottom:-6px}
+.stats{background:var(--navy2);border-top:1px solid rgba(255,255,255,.08)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:26px 18px;text-align:center;border-right:1px solid rgba(255,255,255,.08)}
+.stat:last-child{border:0}
+.stat b{display:block;font-family:var(--head);font-style:italic;font-size:3rem;line-height:1;color:var(--lime)}
+.stat span{color:#bcd0f5;font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero-art{max-width:380px;margin:0 auto}.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08)}}
+
+/* sections */
+section.s{padding:84px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.kicker{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;color:var(--cyan);background:var(--navy);display:inline-block;padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.sec-head h2{font-family:var(--head);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4rem);line-height:.95;color:var(--navy)}
+.sec-head h2 small{display:block;font-family:var(--script);font-style:normal;text-transform:none;font-size:1.6rem;color:var(--cyan);margin-top:6px;font-weight:700}
+.sec-head p{max-width:460px;color:var(--muted);font-size:.95rem}
+
+/* unit docs */
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.docs{grid-template-columns:1fr}}
+.doc{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 2px 0 var(--line),0 18px 40px -22px rgba(7,29,68,.35);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.doc:hover{transform:translateY(-6px);box-shadow:0 2px 0 var(--line),0 28px 50px -22px rgba(7,29,68,.5)}
+.doc .th{background:var(--navy);padding:22px 22px 0;height:250px;overflow:hidden;position:relative}
+.doc .th img{width:78%;margin:0 auto;border-radius:6px 6px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .35s}
+.doc:hover .th img{transform:translateY(-8px) scale(1.02)}
+.doc .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.doc h3{font-family:var(--head);font-style:italic;font-size:1.75rem;text-transform:uppercase;line-height:1;color:var(--navy)}
+.doc p{color:var(--muted);font-size:.88rem;flex:1}
+.tag{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:5px;background:var(--lime);color:var(--navy);align-self:flex-start}
+.tag.staff{background:var(--red);color:#fff}
+.tag.pend{background:#ffd23d;color:#3b2f00}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+
+/* lessons */
+.lesson{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(7,29,68,.55);margin-bottom:46px;border:1px solid var(--line)}
+.l-head{position:relative;background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr 300px;overflow:hidden;isolation:isolate}
+.l-head .bar{position:absolute;transform:skewX(-24deg);z-index:-1}
+.l-head .bar.a{width:70px;height:200%;left:62%;top:-50%;background:var(--cyan);opacity:.14}
+.l-head .bar.b{width:30px;height:200%;left:68%;top:-50%;background:var(--lime);opacity:.2}
+.l-head .tx{padding:44px 44px 40px}
+.l-head .num{font-family:var(--head);font-style:italic;font-weight:800;font-size:1.1rem;letter-spacing:.2em;color:var(--lime);text-transform:uppercase}
+.l-head h3{font-family:var(--head);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(2.5rem,5.5vw,4.4rem);line-height:.92;margin:8px 0 10px}
+.l-head .sub{font-family:var(--script);font-size:1.75rem;color:var(--cyan)}
+.l-head p{color:#cfe0ff;max-width:560px;margin-top:12px;font-size:.95rem}
+.l-head .art{align-self:stretch}
+.l-head .art img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+@media(max-width:760px){.l-head{grid-template-columns:1fr}.l-head .art{display:none}.l-head .tx{padding:30px 24px}}
+.tabs{display:flex;gap:4px;padding:14px 18px 0;background:var(--navy);overflow-x:auto}
+.tabs button{padding:13px 20px;font-weight:700;font-size:.85rem;color:#a9c1ee;border-radius:12px 12px 0 0;white-space:nowrap;transition:.2s;letter-spacing:.02em}
+.tabs button:hover{color:#fff}
+.tabs button[aria-selected=true]{background:#fff;color:var(--navy)}
+.tabs button .n{display:inline-block;min-width:22px;padding:1px 7px;margin-left:7px;border-radius:99px;font-size:.7rem;background:rgba(255,255,255,.14)}
+.tabs button[aria-selected=true] .n{background:var(--lime)}
+.panel{display:none;padding:30px 34px 38px;animation:fade .35s}
+.panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.panel{padding:22px 16px 28px}}
+
+/* slide viewer */
+.viewer{background:var(--navy);border-radius:16px;padding:14px;position:relative}
+.viewer:fullscreen{border-radius:0;display:flex;flex-direction:column;justify-content:center;padding:20px;background:#020b1f}
+.stage{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#04122e}
+.viewer:fullscreen .stage{aspect-ratio:auto;flex:1;min-height:0}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .25s}
+.stage .arr{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:rgba(7,29,68,.75);color:#fff;font-size:1.4rem;display:grid;place-items:center;backdrop-filter:blur(6px);transition:.2s;z-index:2}
+.stage .arr:hover{background:var(--lime);color:var(--navy)}
+.stage .prev{left:12px}.stage .next{right:12px}
+.vbar{display:flex;align-items:center;gap:12px;margin-top:12px;color:#cfe0ff;font-size:.84rem;font-weight:600;flex-wrap:wrap}
+.vbar .cap{flex:1;min-width:160px;color:#fff;font-weight:700}
+.vbar .cnt{font-variant-numeric:tabular-nums;color:var(--lime)}
+.ic{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#fff;font-size:1.05rem;transition:.2s}
+.ic:hover{background:var(--lime);color:var(--navy)}
+.strip{display:flex;gap:8px;overflow-x:auto;margin-top:12px;padding-bottom:6px;scrollbar-width:thin;scrollbar-color:var(--cyan) transparent}
+.strip button{flex:0 0 118px;border-radius:7px;overflow:hidden;opacity:.55;border:2px solid transparent;transition:.2s;aspect-ratio:16/9;background:#04122e}
+.strip button img{width:100%;height:100%;object-fit:cover}
+.strip button:hover{opacity:.9}
+.strip button.on{opacity:1;border-color:var(--lime)}
+.viewer:fullscreen .strip{display:none}
+.hint{font-size:.78rem;color:#8ea8d8;margin-left:auto}
+
+/* tool */
+.tool{background:linear-gradient(135deg,var(--navy),var(--navy3));border-radius:16px;color:#fff;overflow:hidden;position:relative}
+.tool .launch{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:36px}
+.tool h4{font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:2.4rem;line-height:.95}
+.tool h4 em{color:var(--lime);font-style:italic}
+.tool p{color:#cfe0ff;margin:10px 0 20px;font-size:.93rem}
+.tool .mock{border-radius:12px;background:#fff;aspect-ratio:16/10;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.4);transform:rotate(1.6deg)}
+.tool .mock::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,#eef3fb 38px 40px),repeating-linear-gradient(0deg,transparent 0 30px,#eef3fb 30px 32px)}
+.tool .mock .bars{position:relative;display:flex;align-items:flex-end;gap:14px;height:62%}
+.tool .mock .bars i{width:34px;border-radius:6px 6px 0 0;animation:grow 2.6s ease-in-out infinite alternate}
+.tool .mock .bars i:nth-child(1){background:var(--cyan);height:55%}
+.tool .mock .bars i:nth-child(2){background:var(--lime);height:85%;animation-delay:.3s}
+.tool .mock .bars i:nth-child(3){background:var(--red);height:40%;animation-delay:.6s}
+.tool .mock .bars i:nth-child(4){background:var(--navy);height:70%;animation-delay:.9s}
+@keyframes grow{to{transform:scaleY(.72);transform-origin:bottom}}
+.tool .frame{display:none;background:#fff;position:relative}
+.tool.live .launch{display:none}.tool.live .frame{display:block}
+.tool .frame iframe{width:100%;height:min(78vh,760px);border:0;display:block;background:#fff}
+.tool .fbar{display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--navy);flex-wrap:wrap}
+.tool .fbar b{font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:1.25rem;flex:1}
+.tool:fullscreen{border-radius:0;display:flex;flex-direction:column}
+.tool:fullscreen .frame{flex:1;display:flex;flex-direction:column}
+.tool:fullscreen .frame iframe{flex:1;height:auto}
+@media(max-width:760px){.tool .launch{grid-template-columns:1fr;padding:24px}.tool .mock{order:-1}}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;text-align:left}
+.card:hover{transform:translateY(-5px);box-shadow:0 20px 36px -20px rgba(7,29,68,.45);border-color:var(--cyan)}
+.card .im{aspect-ratio:8.5/11;background:var(--paper);overflow:hidden;border-bottom:1px solid var(--line);position:relative}
+.card .im img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+.card:hover .im img{transform:scale(1.04)}
+.card .im::after{content:"Preview";position:absolute;right:10px;bottom:10px;background:var(--navy);color:#fff;font-size:.7rem;font-weight:700;padding:5px 11px;border-radius:99px;opacity:0;transform:translateY(6px);transition:.2s}
+.card:hover .im::after{opacity:1;transform:none}
+.card .tt{padding:14px 15px 16px;display:flex;flex-direction:column;gap:4px}
+.card .tt b{font-size:.9rem;line-height:1.3;color:var(--navy)}
+.card .tt span{font-size:.75rem;color:var(--muted);font-weight:600}
+.langs{display:inline-flex;background:var(--paper);border-radius:99px;padding:4px;margin-bottom:22px;border:1px solid var(--line)}
+.langs button{padding:8px 20px;border-radius:99px;font-weight:700;font-size:.82rem;color:var(--muted);transition:.2s}
+.langs button.on{background:var(--navy);color:#fff}
+.fam{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:34px;align-items:center}
+@media(max-width:760px){.fam{grid-template-columns:1fr}}
+.fam .card{max-width:340px}
+.fam h4{font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:2.3rem;line-height:1;color:var(--navy)}
+.fam h4 span{font-family:var(--script);font-style:normal;text-transform:none;color:var(--cyan);display:block;font-size:1.6rem}
+.fam p{color:var(--muted);margin:10px 0 18px}
+.note{display:flex;gap:14px;background:#fff8e1;border:1px solid #ffe08a;border-left:6px solid #ffc400;padding:16px 18px;border-radius:12px;margin-bottom:24px;font-size:.88rem;color:#4a3b00}
+.note b{display:block;margin-bottom:2px}
+.note.blue{background:#e9fbfd;border-color:#a8eef3;border-left-color:var(--cyan);color:#07343a}
+.sub-h{font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:1.5rem;color:var(--navy);margin:30px 0 14px;display:flex;align-items:center;gap:12px}
+.sub-h::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* journey */
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.journey{grid-template-columns:1fr}}
+.j{position:relative;background:var(--navy);color:#fff;border-radius:var(--r);padding:28px;overflow:hidden;text-decoration:none;transition:transform .25s}
+.j:hover{transform:translateY(-6px)}
+.j .big{font-family:var(--head);font-style:italic;font-weight:800;font-size:6rem;line-height:.8;color:transparent;-webkit-text-stroke:2px var(--cyan);opacity:.7}
+.j h3{font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:2rem;line-height:1;margin:12px 0 8px}
+.j p{color:#bcd0f5;font-size:.88rem}
+.j .go{display:inline-block;margin-top:14px;color:var(--lime);font-weight:700;font-size:.84rem}
+.j img{position:absolute;right:-30px;bottom:-30px;width:190px;opacity:.9;border-radius:50%;-webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent);mask-image:radial-gradient(closest-side,#000 60%,transparent)}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(2,11,31,.9);display:none;align-items:center;justify-content:center;padding:2vh 2vw;backdrop-filter:blur(5px)}
+.modal.on{display:flex;animation:fade .25s}
+.mbox{background:#fff;border-radius:16px;overflow:hidden;width:min(1100px,100%);height:min(94vh,1000px);display:flex;flex-direction:column}
+.mtop{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--navy);color:#fff;flex-wrap:wrap}
+.mtop b{font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:1.3rem;flex:1;min-width:160px}
+.mbox iframe{flex:1;border:0;width:100%;background:#525659}
+.mfoot{padding:8px 14px;font-size:.76rem;color:var(--muted);background:var(--paper)}
+
+footer{background:var(--navy);color:#bcd0f5;padding:50px 0 40px;font-size:.85rem}
+footer .wrap{display:flex;gap:30px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer img{height:44px}
+footer .slashes{margin-bottom:10px}
+footer p{max-width:620px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media print{.nav,.modal,.tool .frame{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="WISE, A BEAC Initiative"><img class="logo" src="assets/art/wise-logo.png" alt="WISE Financial Literacy, a BEAC initiative"></a>
+    <nav aria-label="Sections">
+      <a href="#unit" class="keep">Unit Guides</a>
+      <a href="#l11" class="keep">1.1</a>
+      <a href="#l12" class="keep">1.2</a>
+      <a href="#l13" class="keep">1.3</a>
+      <a href="#next">What's Next</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <i class="bar b1"></i><i class="bar b2"></i><i class="bar b3"></i>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><span class="slashes"><i></i><i></i><i></i></span>BEAC WISE Financial Literacy &middot; Grades 7&ndash;12</div>
+      <h1>Unit 1<span>Budgeting<br>&amp; Planning</span></h1>
+      <div class="script">Money skills that stick.</div>
+      <p class="lead">Everything a facilitator needs in one place: the guide, student workbook, answer key, slide decks, worksheets, interactive tools and English and Spanish family connections for all three lessons.</p>
+      <div class="cta">
+        <a class="btn lime" href="#l11">Start with Lesson 1.1 &rarr;</a>
+        <a class="btn ghost" href="#unit">Unit guides &amp; workbook</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="show" src="assets/art/hero-l11.webp" alt="">
+      <img src="assets/art/hero-l12.webp" alt="">
+      <img src="assets/art/hero-l13.webp" alt="">
+    </div>
+  </div>
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b data-n="3">0</b><span>Lessons</span></div>
+      <div class="stat"><b data-n="34">0</b><span>Slides</span></div>
+      <div class="stat"><b data-n="3">0</b><span>Interactive tools</span></div>
+      <div class="stat"><b data-n="2">0</b><span>Languages for families</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- UNIT DOCS -->
+<section class="s" id="unit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="kicker">Unit 1 core documents</span><h2>Start with the unit<small>Guide, workbook and answer key</small></h2></div>
+      <p>Each unit opens with its Facilitator Guide, a fillable Student Workbook and a Teacher Answer Key. Open them here or download.</p>
+    </div>
+    <div class="docs">
+      <article class="doc rv">
+        <div class="th"><img src="assets/thumbs/BEAC-WISE-Facilitator-Guide---Unit-1.webp" alt="Facilitator Guide cover" loading="lazy"></div>
+        <div class="bd"><span class="tag">25 pages</span><h3>Facilitator Guide</h3>
+          <p>Unit overview, lesson breakdowns, objectives, timed instruction, materials and checks for understanding.</p>
+          <div class="row"><button class="btn navy sm" data-open="files/unit-1/BEAC-WISE-Facilitator-Guide---Unit-1.pdf" data-title="Unit 1 Facilitator Guide">Open</button><a class="btn line sm" href="files/unit-1/BEAC-WISE-Facilitator-Guide---Unit-1.pdf" download>Download</a></div></div>
+      </article>
+      <article class="doc rv">
+        <div class="th"><img src="assets/thumbs/BEAC-WISE-Student-Workbook---Unit-1.webp" alt="Student Workbook cover" loading="lazy"></div>
+        <div class="bd"><span class="tag">11 pages &middot; fillable</span><h3>Student Workbook</h3>
+          <p>The student-facing pages for the whole unit, ready to fill in on screen or print.</p>
+          <div class="row"><button class="btn navy sm" data-open="files/unit-1/BEAC-WISE-Student-Workbook---Unit-1.pdf" data-title="Unit 1 Student Workbook">Open</button><a class="btn line sm" href="files/unit-1/BEAC-WISE-Student-Workbook---Unit-1.pdf" download>Download (30 MB)</a></div></div>
+      </article>
+      <article class="doc rv">
+        <div class="th"><img src="assets/thumbs/BEAC-WISE-Unit-1-Teacher-Answer-Key.webp" alt="Teacher Answer Key cover" loading="lazy"></div>
+        <div class="bd"><span class="tag staff">Staff only</span><h3>Teacher Answer Key</h3>
+          <p>Answers and scoring guidance for the workbook. Keep with staff, not student access.</p>
+          <div class="row"><button class="btn navy sm" data-open="files/unit-1/BEAC-WISE-Unit-1-Teacher-Answer-Key.pdf" data-title="Unit 1 Teacher Answer Key">Open</button><a class="btn line sm" href="files/unit-1/BEAC-WISE-Unit-1-Teacher-Answer-Key.pdf" download>Download</a></div></div>
+      </article>
+    </div>
+
+    <div class="journey" style="margin-top:46px">
+      <a class="j rv" href="#l11"><div class="big">1.1</div><h3>Introduction to Budgeting</h3><p>Income vs. expenses, fixed and variable costs, and building a first budget.</p><span class="go">Jump to lesson &rarr;</span><img src="assets/art/hero-l11.webp" alt=""></a>
+      <a class="j rv" href="#l12"><div class="big">1.2</div><h3>Needs vs. Wants</h3><p>A financial perspective on sorting purchases and planning a $400 month.</p><span class="go">Jump to lesson &rarr;</span><img src="assets/art/hero-l12.webp" alt=""></a>
+      <a class="j rv" href="#l13"><div class="big">1.3</div><h3>Saving with Purpose</h3><p>Emergency funds, paying yourself first and setting SMART savings goals.</p><span class="go">Jump to lesson &rarr;</span><img src="assets/art/hero-l13.webp" alt=""></a>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS rendered by JS -->
+<div id="lessons"></div>
+
+<section class="s" id="next" style="background:var(--navy);color:#fff">
+  <div class="wrap" style="text-align:center">
+    <span class="slashes" style="margin-bottom:18px"><i></i><i></i><i></i></span>
+    <h2 style="font-family:var(--head);font-style:italic;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4.2rem);line-height:.95">Units 2 &amp; 3 are<br><span style="color:var(--lime)">built and ready</span></h2>
+    <p style="color:#bcd0f5;max-width:620px;margin:18px auto 0">Unit 2 (Money Mindset &amp; Values) and Unit 3 (Saving, Interest &amp; Inflation) follow the same structure: facilitator guide, workbook, answer key, slides, interactive tools and bilingual family connections for every lesson.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><span class="slashes"><i></i><i></i><i></i></span><br><img src="assets/art/wise-logo.png" alt="WISE Financial Literacy, a BEAC initiative"></div>
+    <p>BEAC WISE Financial Literacy &middot; Unit 1: Budgeting &amp; Planning &middot; Grades 7&ndash;12. Review copy. Curriculum source credits are retained in the Facilitator Guide. Interactive tools run in your browser and do not send any data anywhere.</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Document viewer">
+  <div class="mbox">
+    <div class="mtop"><b id="mtitle">Document</b>
+      <a class="btn lime sm" id="mnew" target="_blank" rel="noopener">Open in new tab</a>
+      <a class="btn ghost sm" id="mdl" download>Download</a>
+      <button class="ic" id="mclose" aria-label="Close">&#10005;</button></div>
+    <iframe id="mframe" title="Document preview"></iframe>
+    <div class="mfoot">If the preview doesn't load on your device, use Open in new tab or Download.</div>
+  </div>
+</div>
+
+<script>
+const F='files/unit-1/', T='assets/thumbs/', S='assets/slides/';
+const TITLES={
+ l11:['Introduction to Budgeting','What Is a Budget?','What Are Your Goals?','Why Budgeting Matters','Income vs. Expenses','Types of Income','Fixed Expenses','Variable Expenses','Savings & Financial Goals','Tracking Your Money','Using the Budget Tracking Worksheet','Build a Budget','Reflection Questions','Key Vocabulary','Finances Under Control'],
+ l12:['Needs vs. Wants','Session Objectives','Reflect on Recent Purchases','Sorting Needs and Wants','Create a Personal Budget','Peer Budget Comparison','Reflective Journaling','Needs, Wants and Habits','Assessment and Feedback'],
+ l13:['Saving with Purpose','Think, Pair, Share','What Is Saving?','What Is an Emergency Fund?','Pay Yourself First','SMART Savings Goals','Create Your SMART Goal','Financial Priorities','Building a Savings Habit','Reflection Questions']
+};
+const LESSONS=[
+ {id:'l11',num:'Unit 1 / Lesson 1.1',title:'Introduction to Budgeting',sub:'Understanding income and expenses',
+  blurb:'Students learn what a budget is, tell income from expenses, sort fixed and variable costs, and build a budget for $1,000 a month.',
+  pptx:'Unit-1.1---Introduction-to-Budgeting.pptx',
+  tool:{name:'Budget Builder',file:'Budget-Builder-1.1.html',desc:'Where will your $1,000 go? Students build a monthly plan with fixed and variable expenses, then see what changes when a surprise expense comes up.'},
+  sheets:[
+   {t:'Monthly Budget Worksheet',s:'Budget tracking worksheet',f:'Unit-1.1-Monthly-Budget-Worksheet.pdf'},
+   {t:'Seven-Day Spending Log',s:'Take-home tracking activity',f:'Lesson-1.1-Seven-Day-Spending-Log.pdf'}],
+  fam:{en:'Family-Connections-1.1.pdf',es:'Conexiones-Familiares-1.1.pdf',talk:'If you created a budget today, what would your top three spending categories be?'},
+  third:[
+   {t:'Rogue Credit Union: Budget Simulation',s:'Publisher original',f:'third-party/Rogue-Credit-Union---Budget-Simulation---Original.pdf',th:'Rogue-Credit-Union---Budget-Simulation---Original'},
+   {t:'ABA: Monthly Budget',s:'Budgeting in the Real World',f:'third-party/ABA---Budgeting-in-the-Real-World---Monthly-Budget.pdf',th:'ABA---Budgeting-in-the-Real-World---Monthly-Budget'}]},
+ {id:'l12',num:'Unit 1 / Lesson 1.2',title:'Needs vs. Wants',sub:'A financial perspective',
+  blurb:'Students reflect on recent purchases, sort needs from wants, plan a $400 month and compare choices with a peer.',
+  pptx:'Unit-1.2---Needs-vs.-Wants.pptx',
+  tool:{name:'Needs vs. Wants Spending Planner',file:'Needs-vs-Wants-Spending-Planner-1.2.html',desc:'Students sort expenses into needs and wants in a $400 monthly plan or a $50 challenge, then compare their choices and see what is left over.'},
+  sheets:[
+   {t:'My $400 Monthly Budget',s:'Budget planning page',f:'Lesson-1.2-My-400-Monthly-Budget.pdf'},
+   {t:'Journal Reflection',s:'Spending influences',f:'Unit-1.2-Journal-Reflection.pdf'},
+   {t:'Journal Reflection, Page 2',s:'Budget reflection',f:'Unit-1.2-Journal-Reflection-Page-2-Budget.pdf'},
+   {t:'Needs vs. Wants Challenge',s:'Completed example, 2 pages',f:'Unit-1.2-Needs-vs-Wants-Challenge-Complete.pdf'}],
+  fam:{en:'Family-Connections-1.2.pdf',es:'Conexiones-Familiares-1.2.pdf',talk:'Which is harder for you to manage: needs or wants?'}},
+ {id:'l13',num:'Unit 1 / Lesson 1.3',title:'Saving with Purpose',sub:'Building good money habits early',
+  blurb:'Students explore why we save, what an emergency fund is, why to pay yourself first, and write a SMART savings goal.',
+  pptx:'Unit-1.3---Saving-with-Purpose.pptx',
+  tool:{name:'Savings Goal Lab',file:'Savings-Goal-Lab-1.3.html',desc:'Students pick a savings goal, choose pay-yourself-first strategies, then test the plan against a surprise expense. Monthly and weekly plans included.'},
+  sheets:[
+   {t:'Saving Strategies Simulation',s:'2-page simulation',f:'Lesson-1.3-Saving-Strategies-Simulation.pdf'},
+   {t:'SMART Goal Planning Sheet',s:'Financial goal planner',f:'SMART-Goal-Planning-Sheet-Financial.pdf'},
+   {t:'SMART Savings Goals',s:'Goal-writing page',f:'SMART-Savings-Goals.pdf'}],
+  fam:{en:'Family-Connections-1.3.pdf',es:'Conexiones-Familiares-1.3.pdf',talk:'What is one thing you would save for, and how long would it take?'}}
+];
+const dirOf=L=>F+L.id+'/';
+const thumb=f=>T+f.split('/').pop().replace(/\.pdf$/,'')+'.webp';
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+function card(L,x){
+  const th=x.th?T+x.th+'.webp':thumb(x.f);
+  return `<button class="card" data-open="${dirOf(L)+x.f}" data-title="${esc(x.t)}"><div class="im"><img src="${th}" alt="" loading="lazy"></div><div class="tt"><b>${esc(x.t)}</b><span>${esc(x.s)}</span></div></button>`;
+}
+function lessonHTML(L,i){
+  const n=TITLES[L.id].length, d=dirOf(L);
+  const third=L.third?`<div class="sub-h">Third-party resources</div>
+    <div class="note"><div><b>Permission review pending</b>These two publisher PDFs are included for review. BEAC should confirm permission before commercial use or distribution. If removed, the lesson keeps the core budgeting activity and uses Budget Builder as the digital option.</div></div>
+    <div class="grid">${L.third.map(x=>card(L,x)).join('')}</div>`:'';
+  return `<section class="s" id="${L.id}" style="padding:${i?'0':'0'} 0 0"><div class="wrap">
+  <article class="lesson rv">
+    <div class="l-head"><i class="bar a"></i><i class="bar b"></i>
+      <div class="tx"><div class="num">${L.num}</div><h3>${L.title}</h3><div class="sub">${L.sub}</div><p>${L.blurb}</p></div>
+      <div class="art"><img src="assets/art/hero-${L.id}.webp" alt="" loading="lazy"></div></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="slides">Slides<span class="n">${n}</span></button>
+      <button role="tab" aria-selected="false" data-tab="tool">Interactive tool</button>
+      <button role="tab" aria-selected="false" data-tab="sheets">Worksheets<span class="n">${L.sheets.length}</span></button>
+      <button role="tab" aria-selected="false" data-tab="family">Family connections<span class="n">EN/ES</span></button>
+      ${L.third?'<button role="tab" aria-selected="false" data-tab="third">Publisher PDFs<span class="n">2</span></button>':''}
+    </div>
+
+    <div class="panel on" data-panel="slides">
+      <div class="viewer" data-viewer="${L.id}" data-n="${n}">
+        <div class="stage"><img alt=""><button class="arr prev" aria-label="Previous slide">&#8249;</button><button class="arr next" aria-label="Next slide">&#8250;</button></div>
+        <div class="vbar"><span class="cnt"></span><span class="cap"></span><span class="hint">&larr; &rarr; keys to navigate</span>
+          <button class="ic fs" aria-label="Full screen" title="Full screen">&#9974;</button></div>
+        <div class="strip">${Array.from({length:n},(_,k)=>`<button data-i="${k}" aria-label="Slide ${k+1}"><img src="${S}${L.id}-${String(k+1).padStart(2,'0')}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
+      </div>
+      <div class="row" style="margin-top:18px"><a class="btn navy sm" href="${d+L.pptx}" download>Download PowerPoint (.pptx)</a></div>
+    </div>
+
+    <div class="panel" data-panel="tool">
+      <div class="tool">
+        <div class="launch"><div><span class="tag">Interactive</span><h4 style="margin-top:12px">${esc(L.tool.name)}</h4><p>${L.tool.desc}</p>
+          <div class="row"><button class="btn lime sm go">Launch the tool &rarr;</button><a class="btn ghost sm" href="${d+L.tool.file}" target="_blank" rel="noopener">Open in new tab</a></div></div>
+          <div class="mock" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i></div></div></div>
+        <div class="frame"><div class="fbar"><b>${esc(L.tool.name)}</b><button class="btn ghost sm fsb">Full screen</button><a class="btn ghost sm" href="${d+L.tool.file}" target="_blank" rel="noopener">New tab</a><button class="btn ghost sm close">Close</button></div>
+          <iframe data-src="${d+L.tool.file}" title="${esc(L.tool.name)}"></iframe></div>
+      </div>
+    </div>
+
+    <div class="panel" data-panel="sheets"><div class="grid">${L.sheets.map(x=>card(L,x)).join('')}</div></div>
+
+    <div class="panel" data-panel="family">
+      <div class="langs" role="group" aria-label="Language"><button class="on" data-lang="en">English</button><button data-lang="es">Espa&ntilde;ol</button></div>
+      <div class="fam">
+        <button class="card" data-fam data-open="${d+L.fam.en}" data-title="Family Connections ${L.id.slice(1,2)}.${L.id.slice(2)}"><div class="im"><img src="${thumb(L.fam.en)}" alt="" loading="lazy"></div></button>
+        <div><h4><span>Take it home</span>Family Connections</h4>
+          <p>A one-page take-home with what families should know, a conversation starter and a short activity to try together. Starter question: <i>&ldquo;${esc(L.fam.talk)}&rdquo;</i></p>
+          <div class="row"><button class="btn navy sm" data-famopen>Open</button><a class="btn line sm" data-famdl download href="${d+L.fam.en}">Download</a></div></div>
+      </div>
+    </div>
+    ${L.third?`<div class="panel" data-panel="third">${third}</div>`:''}
+  </article></div></section>`;
+}
+document.getElementById('lessons').innerHTML=LESSONS.map(lessonHTML).join('');
+
+/* tabs, viewers, tools, family per lesson */
+LESSONS.forEach(L=>{
+  const root=document.getElementById(L.id), d=dirOf(L);
+  root.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+    root.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+    root.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===b.dataset.tab));
+  }));
+  // slides
+  const v=root.querySelector('.viewer'), n=+v.dataset.n, img=v.querySelector('.stage img'), cnt=v.querySelector('.cnt'), cap=v.querySelector('.cap'), btns=[...v.querySelectorAll('.strip button')];
+  let i=0;
+  function show(k,scroll=true){i=(k+n)%n; img.style.opacity=.2; img.onload=()=>img.style.opacity=1; img.src=`${S}${L.id}-${String(i+1).padStart(2,'0')}.jpg`;
+    cnt.textContent=`${String(i+1).padStart(2,'0')} / ${n}`; cap.textContent=TITLES[L.id][i];
+    btns.forEach((b,j)=>b.classList.toggle('on',j===i));
+    if(scroll){const b=btns[i],s=b.parentElement;s.scrollTo({left:b.offsetLeft-s.clientWidth/2+b.clientWidth/2,behavior:'smooth'})}
+    if(i+1<n)new Image().src=`${S}${L.id}-${String(i+2).padStart(2,'0')}.jpg`;}
+  show(0,false);
+  v.querySelector('.prev').onclick=()=>show(i-1); v.querySelector('.next').onclick=()=>show(i+1);
+  btns.forEach((b,j)=>b.onclick=()=>show(j));
+  v.setAttribute('tabindex','0');
+  v.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){show(i+1);e.preventDefault()}else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault()}});
+  v.querySelector('.fs').onclick=()=>{document.fullscreenElement?document.exitFullscreen():v.requestFullscreen&&v.requestFullscreen(); v.focus()};
+  // swipe
+  let sx=null;v.querySelector('.stage').addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+  v.querySelector('.stage').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));sx=null});
+  // tool
+  const tool=root.querySelector('.tool'), fr=tool.querySelector('iframe');
+  tool.querySelector('.go').onclick=()=>{if(!fr.src)fr.src=fr.dataset.src;tool.classList.add('live')};
+  tool.querySelector('.close').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();tool.classList.remove('live');fr.removeAttribute('src')};
+  tool.querySelector('.fsb').onclick=()=>{document.fullscreenElement?document.exitFullscreen():tool.requestFullscreen()};
+  // family language
+  const fam=root.querySelector('[data-panel=family]'), fc=fam.querySelector('[data-fam]'), fo=fam.querySelector('[data-famopen]'), fd=fam.querySelector('[data-famdl]');
+  fam.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>{
+    fam.querySelectorAll('.langs button').forEach(x=>x.classList.toggle('on',x===b));
+    const f=L.fam[b.dataset.lang], es=b.dataset.lang==='es';
+    fc.querySelector('img').src=thumb(f); fc.dataset.open=d+f; fc.dataset.title=(es?'Conexiones Familiares ':'Family Connections ')+L.id.slice(1,2)+'.'+L.id.slice(2);
+    fd.href=d+f;
+  });
+  fo.onclick=()=>fc.click();
+});
+
+/* modal */
+const modal=document.getElementById('modal'), mf=document.getElementById('mframe');
+function openDoc(src,title){document.getElementById('mtitle').textContent=title;mf.src=src+'#view=FitH';
+  document.getElementById('mnew').href=src;const dl=document.getElementById('mdl');dl.href=src;modal.classList.add('on');document.body.style.overflow='hidden';document.getElementById('mclose').focus()}
+function closeDoc(){modal.classList.remove('on');mf.removeAttribute('src');document.body.style.overflow=''}
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o&&!o.hasAttribute('data-famopen')){openDoc(o.dataset.open,o.dataset.title||'Document')}});
+document.getElementById('mclose').onclick=closeDoc;
+modal.addEventListener('click',e=>{if(e.target===modal)closeDoc()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('on'))closeDoc()});
+
+/* hero art rotator + counters + reveal + nav highlight */
+const arts=[...document.querySelectorAll('.hero-art img')];let ai=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{arts[ai].classList.remove('show');ai=(ai+1)%arts.length;arts[ai].classList.add('show')},3800);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const t=+e.target.dataset.n;let c=0;const st=()=>{c++;e.target.textContent=c;if(c<t)setTimeout(st,Math.max(18,700/t))};st()}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>{if(el.tagName==='B')cio.observe(el)});
+const links=[...document.querySelectorAll('.nav nav a')];
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['unit','l11','l12','l13','next'].forEach(id=>sio.observe(document.getElementById(id)));
+</script>
+</body>
+</html>
